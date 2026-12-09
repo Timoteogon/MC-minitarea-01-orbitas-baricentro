@@ -30,7 +30,7 @@ Se escribió y corrió en Google Colab. Abre el notebook y ejecuta las celdas en
 
 ## Uso de IA
 
-Se usó Claude (Anthropic) como asistente para la gráfica, el cálculo de los periodos y la redacción de las celdas de texto. El código fue revisado y el profesor lo evaluó como parte del curso.
+Se usó Claude (Anthropic) como asistente para la gráfica y la revisión de las celdas de texto. El código fue revisado y el profesor lo evaluó como parte del curso.
 
 ## Licencia
 

@@ -34,4 +34,4 @@ Se usó Claude (Anthropic) como asistente para la gráfica y la revisión de las
 
 ## Licencia
 
-MIT, © 2026 Mateo Chavarria Gonzalez. Ver [`LICENSE`](LICENSE).
+MIT, © 2026 Mateo C. Gonzalez. Ver [`LICENSE`](LICENSE).
